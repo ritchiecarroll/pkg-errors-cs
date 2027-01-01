@@ -29,7 +29,6 @@ using static go.github.com.pkg.errors_package;
 
 // <ExportedTypeAliases>
 [assembly: GoDynamicTypeLift("6769746875622e636f6d2f706b672f6572726f72732e636175736572", "Cause_causer")]
-[assembly: GoDynamicTypeLift("696e746572666163657b43617573652829206572726f727d", "Cause_causer")]
 // </ExportedTypeAliases>
 
 // As types are cast to interfaces in Go source code, the go2cs code converter
@@ -144,7 +143,7 @@ partial class errorsᴛstack {
     [global::System.Runtime.CompilerServices.MethodImpl(global::System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining), global::System.Diagnostics.StackTraceHidden, global::System.Diagnostics.DebuggerStepThrough] internal static StackTrace StackTrace(this ref stack s) => errors_package.StackTrace⁔(ref s);
 }
 partial class errorsᴛwithMessage {
-    [global::System.Runtime.CompilerServices.MethodImpl(global::System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining), global::System.Diagnostics.StackTraceHidden, global::System.Diagnostics.DebuggerStepThrough] internal static @string Error(this ref withMessage w) => errors_package.Error⁔(ref w);
+    [global::System.Runtime.CompilerServices.MethodImpl(global::System.Runtime.CompilerServices.MethodImplOptions.NoInlining), global::System.Diagnostics.StackTraceHidden, global::System.Diagnostics.DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static @string Error(this ref withMessage w) => errors_package.Error⁔(ref w);
     [global::System.Runtime.CompilerServices.MethodImpl(global::System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining), global::System.Diagnostics.StackTraceHidden, global::System.Diagnostics.DebuggerStepThrough] internal static error Cause(this ref withMessage w) => errors_package.Cause⁔(ref w);
     [global::System.Runtime.CompilerServices.MethodImpl(global::System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining), global::System.Diagnostics.StackTraceHidden, global::System.Diagnostics.DebuggerStepThrough] internal static error Unwrap(this ref withMessage w) => errors_package.Unwrap⁔(ref w);
     [global::System.Runtime.CompilerServices.MethodImpl(global::System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining), global::System.Diagnostics.StackTraceHidden, global::System.Diagnostics.DebuggerStepThrough] internal static void Format(this ref withMessage w, fmt.State s, rune verb) => errors_package.Format⁔(ref w, s, verb);
